@@ -1,13 +1,13 @@
 
 
 ```markdown
-# 🎙️ Voice AI Agent (Phone Call Assistant)
+🎙️ Voice AI Agent (Phone Call Assistant)
 
-A real-time **Voice AI Agent** that can receive and make phone calls, understand user queries, and respond intelligently using AI.
+A real-time Voice AI Agent that can receive and make phone calls, understand user queries, and respond intelligently using AI.
 
 ---
 
-## 🚀 Features
+🚀 Features
 
 - 📞 Make & receive phone calls via AI
 - 🧠 Natural conversation using LLMs
@@ -17,7 +17,7 @@ A real-time **Voice AI Agent** that can receive and make phone calls, understand
 
 ---
 
-## 🏗️ Architecture
+🏗️ Architecture
 
 ```
 
